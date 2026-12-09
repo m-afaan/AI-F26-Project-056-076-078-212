@@ -6,7 +6,7 @@
 |---|---|---|
 | Saim Altaf | 24014119-056 | [saim-056](https://github.com/saim-056) |
 | Muhammad Afaan | 24014119-076 | [m-afaan](https://github.com/m-afaan) |
-| Sheraz Ahmed | 24014119-078 | [SherazAhmadBaryar](https://github.com/SherazAhmadBaryar) |
+| Sheraz Ahmad Baryar | 24014119-078 | [SherazAhmadBaryar](https://github.com/SherazAhmadBaryar) |
 | Muzaffar Mehmood | 24014119-212 | [muzaffarmehmoodkhan](https://github.com/muzaffarmehmoodkhan) |
 
 ## Idea
