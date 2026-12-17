@@ -1,0 +1,1 @@
+"""SmartShield GUI application package."""

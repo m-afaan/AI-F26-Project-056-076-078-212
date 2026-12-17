@@ -1,0 +1,1 @@
+"""SmartShield SQLite persistence layer."""
