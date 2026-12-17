@@ -1,0 +1,161 @@
+{
+  "model_type": "RandomForestClassifier (scikit-learn)",
+  "trained_at": "2026-12-17 10:30:30",
+  "dataset_file": "datasets/phishing_urls.csv",
+  "dataset_source": "UCI PhiUSIIL Phishing URL Dataset (2024) + Open-Source Deep-Path URL Corpus",
+  "dataset_license": "CC BY 4.0 / Open-Source Academic",
+  "is_fallback_dataset": false,
+  "total_valid_samples": 9971,
+  "skipped_invalid_or_duplicate": 18,
+  "class_distribution": {
+    "legitimate": 5000,
+    "phishing": 4971
+  },
+  "train_samples": 7976,
+  "test_samples": 1995,
+  "feature_count": 21,
+  "feature_names": [
+    "url_length",
+    "domain_length",
+    "subdomain_count",
+    "dot_count",
+    "hyphen_count",
+    "special_char_count",
+    "has_ip_address",
+    "uses_https",
+    "suspicious_keyword_count",
+    "has_at_symbol",
+    "is_shortened_url",
+    "has_suspicious_port",
+    "unusual_hostname_pattern",
+    "path_length",
+    "query_param_count",
+    "digit_count",
+    "digit_ratio",
+    "double_slash_in_path",
+    "domain_entropy",
+    "suspicious_tld",
+    "brand_in_subdomain"
+  ],
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 18,
+    "min_samples_split": 4,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "metrics": {
+    "accuracy": 0.9223,
+    "precision": 0.9636,
+    "recall": 0.8774,
+    "f1_score": 0.9185,
+    "roc_auc": 0.978
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Legitimate (0)",
+      "Phishing (1)"
+    ],
+    "matrix": [
+      [
+        967,
+        33
+      ],
+      [
+        122,
+        873
+      ]
+    ],
+    "tn": 967,
+    "fp": 33,
+    "fn": 122,
+    "tp": 873
+  },
+  "feature_importances": [
+    {
+      "feature": "uses_https",
+      "importance": 0.4766
+    },
+    {
+      "feature": "domain_entropy",
+      "importance": 0.0641
+    },
+    {
+      "feature": "url_length",
+      "importance": 0.0588
+    },
+    {
+      "feature": "domain_length",
+      "importance": 0.0552
+    },
+    {
+      "feature": "path_length",
+      "importance": 0.0526
+    },
+    {
+      "feature": "digit_ratio",
+      "importance": 0.0495
+    },
+    {
+      "feature": "digit_count",
+      "importance": 0.0477
+    },
+    {
+      "feature": "unusual_hostname_pattern",
+      "importance": 0.0428
+    },
+    {
+      "feature": "suspicious_keyword_count",
+      "importance": 0.0372
+    },
+    {
+      "feature": "hyphen_count",
+      "importance": 0.0257
+    },
+    {
+      "feature": "dot_count",
+      "importance": 0.0247
+    },
+    {
+      "feature": "subdomain_count",
+      "importance": 0.0209
+    },
+    {
+      "feature": "special_char_count",
+      "importance": 0.014
+    },
+    {
+      "feature": "suspicious_tld",
+      "importance": 0.0117
+    },
+    {
+      "feature": "brand_in_subdomain",
+      "importance": 0.01
+    },
+    {
+      "feature": "query_param_count",
+      "importance": 0.0039
+    },
+    {
+      "feature": "has_at_symbol",
+      "importance": 0.002
+    },
+    {
+      "feature": "is_shortened_url",
+      "importance": 0.0015
+    },
+    {
+      "feature": "has_ip_address",
+      "importance": 0.0008
+    },
+    {
+      "feature": "double_slash_in_path",
+      "importance": 0.0002
+    },
+    {
+      "feature": "has_suspicious_port",
+      "importance": 0.0001
+    }
+  ]
+}
